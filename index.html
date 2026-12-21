@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECGENIUS | Smart ECG Monitoring</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: #eaf4ff;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0c1b2e;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #38d9ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38d9ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #0c1b2e, #102d46);
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #38d9ff;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    color: #c4d5e8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 12px 25px;
+    background: #38d9ff;
+    color: #07111f;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+h2 {
+    color: #38d9ff;
+    margin-bottom: 22px;
+    font-size: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #102238;
+    padding: 23px;
+    border-radius: 12px;
+    border: 1px solid #203d59;
+}
+
+.card h3 {
+    color: #38d9ff;
+    margin-bottom: 10px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #29445d;
+}
+
+.gallery p {
+    color: #c4d5e8;
+    margin: 8px 0 18px;
+}
+
+.tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tech span {
+    background: #102d46;
+    color: #38d9ff;
+    padding: 10px 17px;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0c1b2e;
+    color: #9eb2c9;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav a {
+        margin: 5px;
+    }
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ECGENIUS</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#technology">Technology</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>ECGENIUS</h1>
+    <h2>Smart ECG Monitoring & Analysis System</h2>
+    <p>
+        An engineering project focused on real-time ECG signal
+        acquisition, digital filtering, heartbeat detection and
+        monitoring using embedded systems and Python.
+    </p>
+    <a class="btn" href="#about">Explore Project</a>
+</div>
+
+<section id="about">
+    <h2>About the Project</h2>
+    <p>
+        ECGENIUS is an ECG monitoring and analysis project that
+        uses the AD8232 ECG sensor, ESP32, Arduino UNO and Python.
+        It acquires ECG signals, processes them to reduce noise,
+        detects important cardiac waveform features and displays
+        heart rate information on a TFT display.
+    </p>
+</section>
+
+<section id="features">
+    <h2>Key Features</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>ECG Acquisition</h3>
+            <p>Acquisition of ECG signals using the AD8232 sensor.</p>
+        </div>
+        <div class="card">
+            <h3>Signal Filtering</h3>
+            <p>Digital filtering to reduce unwanted noise.</p>
+        </div>
+        <div class="card">
+            <h3>R-Peak Detection</h3>
+            <p>Detection of R-peaks and calculation of RR intervals.</p>
+        </div>
+        <div class="card">
+            <h3>BPM Monitoring</h3>
+            <p>Heart rate calculation and display on the TFT screen.</p>
+        </div>
+        <div class="card">
+            <h3>Python Analysis</h3>
+            <p>ECG visualization and offline signal analysis.</p>
+        </div>
+        <div class="card">
+            <h3>Embedded Integration</h3>
+            <p>Integration of ESP32, Arduino UNO and ECG hardware.</p>
+        </div>
+    </div>
+</section>
+
+<section id="technology">
+    <h2>Technologies Used</h2>
+    <div class="tech">
+        <span>ESP32</span>
+        <span>Arduino UNO</span>
+        <span>AD8232</span>
+        <span>Python</span>
+        <span>C / C++</span>
+        <span>TFT Display</span>
+        <span>Digital Signal Processing</span>
+        <span>Wi-Fi Communication</span>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Project Gallery</h2>
+
+    <h3>Hardware Prototype</h3>
+    <div class="gallery">
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.58.41%20PM%20%281%29.jpeg" alt="ECG prototype 1">
+            <p>ECGENIUS Hardware Prototype 1</p>
+        </div>
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.58.41%20PM%20%282%29.jpeg" alt="ECG prototype 2">
+            <p>ECGENIUS Hardware Prototype 2</p>
+        </div>
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.58.41%20PM.jpeg" alt="ECG prototype 3">
+            <p>ECGENIUS Hardware Prototype 3</p>
+        </div>
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.58.42%20PM.jpeg" alt="TFT dashboard">
+            <p>TFT Display Dashboard</p>
+        </div>
+    </div>
+
+    <h3 style="margin-top:35px;">ECG Simulation Results</h3>
+    <div class="gallery">
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.59.41%20PM.jpeg" alt="Raw ECG waveform">
+            <p>Raw ECG Waveform – Original ECG signal.</p>
+        </div>
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.59.42%20PM%20%281%29.jpeg" alt="R peak detection">
+            <p>R-Peak Detection – Identifying R-peaks.</p>
+        </div>
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.59.42%20PM%20%282%29.jpeg" alt="Filtered ECG">
+            <p>Filtered ECG – Noise reduction using digital filters.</p>
+        </div>
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.59.42%20PM.jpeg" alt="QRS energy detection">
+            <p>QRS Energy Detection – Energy and adaptive threshold.</p>
+        </div>
+        <div>
+            <img src="./WhatsApp%20Image%202026-12-21%20at%207.59.44%20PM.jpeg" alt="Morphology preserving ECG">
+            <p>Morphology-Preserving Processing – Maintaining waveform shape.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Project Repository</h2>
+    <p>Explore the source code and implementation details on GitHub.</p>
+    <a class="btn" href="https://github.com/" target="_blank">
+        Visit GitHub
+    </a>
+</section>
+
+<footer>
+    <p>ECGENIUS | Smart ECG Monitoring & Analysis System</p>
+    <p>Engineering Project | Built with Python, ESP32 and Arduino</p>
+    <p>Educational prototype – Not intended for medical diagnosis.</p>
+</footer>
+
+</body>
+</html>
