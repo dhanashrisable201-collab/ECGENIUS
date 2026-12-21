@@ -171,7 +171,55 @@ Main functions:
 - Add more ECG analysis features.
 - Improve signal quality and monitoring capabilities.
 
-## 8. Important Note
+
+## 8. Project Gallery
+
+### 1. Hardware Prototype
+
+![ECGENIUS Prototype 1](./WhatsApp%20Image%202026-12-21%20at%207.58.41%20PM%20%281%29.jpeg)
+
+![ECGENIUS Prototype 2](./WhatsApp%20Image%202026-12-21%20at%207.58.41%20PM%20%282%29.jpeg)
+
+![ECGENIUS Prototype 3](./WhatsApp%20Image%202026-12-21%20at%207.58.41%20PM.jpeg)
+
+### 2. TFT Display Dashboard
+
+![ECGENIUS TFT Display](./WhatsApp%20Image%202026-12-21%20at%207.58.42%20PM.jpeg)
+
+### 3. ECG Simulation Results
+
+**1. Raw ECG Waveform**
+
+Original ECG signal captured from the input.
+
+![Raw ECG](./WhatsApp%20Image%202026-12-21%20at%207.59.41%20PM.jpeg)
+
+**2. R-Peak Detection**
+
+Identifying R-peaks for heart rate calculation.
+
+![R Peak Detection](./WhatsApp%20Image%202026-12-21%20at%207.59.42%20PM%20%281%29.jpeg)
+
+**3. Filtered ECG**
+
+ECG signal after noise filtering using bandpass and 50 Hz notch filters.
+
+![Filtered ECG](./WhatsApp%20Image%202026-12-21%20at%207.59.42%20PM%20%282%29.jpeg)
+
+**4. QRS Energy Detection**
+
+QRS complex detection using energy calculation and an adaptive threshold.
+
+![QRS Detection](./WhatsApp%20Image%202026-12-21%20at%207.59.42%20PM.jpeg)
+
+**5. Morphology-Preserving Processing**
+
+Noise reduction while maintaining the important ECG waveform shape.
+
+![Morphology Processing](./WhatsApp%20Image%202026-12-21%20at%207.59.44%20PM.jpeg)
+
+
+## 9. Important Note
 
 ECGENIUS is an engineering and educational ECG monitoring project. Its output is intended for experimentation and learning and is not a clinically validated medical diagnosis.
 
