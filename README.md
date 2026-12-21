@@ -36,13 +36,14 @@ The project has two parts:
 
 ### A. AD8232 ECG Sensor to ESP32
 
-| AD8232 Pin | ESP32 Connection |
-| GND        | GND              |
-| 3.3V       | 3V3              |
-| OUTPUT     | GPIO 32          |
-| LO+        | GPIO 34          |
-| LO-        | GPIO 35          |
-| SDN        | GPIO 33          |
+| AD8232 Pin | ESP32 Pin |
+|------------|-----------|
+| GND        | GND       |
+| 3.3V       | 3V3       |
+| OUTPUT     | GPIO 32   |
+| LO+        | GPIO 34   |
+| LO-        | GPIO 35   |
+| SDN        | GPIO 33   |
 
 **Purpose of connections:**
 - OUTPUT carries the ECG signal to ESP32.
@@ -51,11 +52,10 @@ The project has two parts:
 - GND and 3.3V provide power connections.
 
 ### B. ESP32 to Arduino UNO
-
-| ESP32        | Arduino UNO |
-| GPIO 17 (TX) | D0 (RX)     |
-| GND          | GND         |
-
+| ESP32 Pin | Arduino UNO Pin |
+|-----------|-----------------|
+| GPIO 17 (TX) | D0 (RX) |
+| GND | GND |
 - Communication is done using UART serial communication.
 - Baud rate: 115200.
 - ESP32 sends processed ECG information to Arduino UNO.
